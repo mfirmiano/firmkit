@@ -130,11 +130,32 @@ Antes de começar, mostre como pretende realizar essa tarefa.
 
 ### O Plano da IA
 
-_Cole o print do plano e conte o que você ajustou antes de a IA começar._
+Delegação executada no Claude, com a ferramenta PCI Concursos por MCP. Antes de começar, a IA apresentou este plano:
+
+1. Buscar no PCI Concursos um cargo por vez: analista de TI, técnico de TI, desenvolvedor, programador, analista de sistemas, suporte, redes, infraestrutura, banco de dados, ciência de dados e segurança da informação.
+2. Juntar os resultados e tirar os concursos repetidos.
+3. Manter só os que têm inscrições abertas ou em breve, usando as datas calculadas pela própria fonte.
+4. Montar uma tabela ordenada pelo prazo mais urgente, com órgão, cargo, vagas, salário, período de inscrição, situação e link.
+5. Separar fatos encontrados de sugestões da IA e escrever "não informado" onde faltar dado.
+6. Listar o que conferir no edital oficial.
+7. Só consultar: sem enviar mensagens, sem mexer na agenda e sem fazer inscrição.
+
+Aprovei o plano sem mudanças. Durante a execução, a IA acrescentou buscas por "tecnologia da informação" e "informática", porque a fonte ignora a sigla "TI". Também tirou do relatório os cargos de professor, instrutor e monitor de informática.
+
+<!-- Cole aqui o print do plano -->
 
 ### O Resultado
 
-_Cole o print do resultado e conte como você conferiu antes de usar._
+A IA gerou o relatório [Concursos Públicos de TI - 05/12/2026](06-minha-entrega/relatorio-concursos-ti-2026-12-05.md). Ele tem 70 órgãos com cargo de TI e inscrições abertas ou em breve, separa fatos de sugestões e traz a lista do que conferir no edital.
+
+**Conferência:**
+- [x] Nenhuma mensagem foi enviada e nenhum compromisso foi alterado: a IA só consultou e preparou o relatório.
+- [x] O salário "até" e o número de vagas são do concurso inteiro, e não do cargo de TI. O relatório avisa isso.
+- [ ] Abrir 3 links do relatório por amostragem e comparar órgão, cargo, datas e salário com o site.
+
+<!-- Cole aqui o print do resultado -->
+
+> Gerado em [Claude](https://claude.ai) com o MCP do PCI Concursos.
 
 ### Como Foi para Você
 
