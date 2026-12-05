@@ -54,24 +54,78 @@ Nada de e-mail, nome de cliente, dado da empresa, senha ou informação pessoal 
 
 ### Minha Tarefa Real
 
-_Qual tarefa da sua semana você escolheu e por que ela vale a pena?_
+Toda semana eu faço uma varredura de concursos públicos relacionados à área de TI (desenvolvimento, suporte, infraestrutura, análise de sistemas, dados e segurança) para não perder nenhum edital que me interesse. Feita à mão, ela exige abrir vários sites, filtrar cargo por cargo e anotar prazos. Vale a pena delegar porque é repetitiva, tem critério claro e o resultado é um relatório que eu confiro em poucos minutos.
 
 ### Meus Atalhos
 
-_Conte quais modelos do kit você adaptou, o que ficou fixo e o que muda a cada uso._
+Adaptei dois modelos do kit: [Pesquisar um Assunto](01-prompts/03-pesquisar-um-assunto.md), que virou a varredura de concursos, e [Comparar Alternativas](01-prompts/04-comparar-alternativas.md), que uso para escolher em quais concursos focar. **Fica fixo:** a área (TI), a lista de cargos buscados, a fonte (PCI Concursos via MCP), o formato da tabela e a separação entre fato e sugestão. **Muda a cada uso:** o período, a região e os concursos que entram na comparação.
 
 ```text
-Cole aqui o seu primeiro atalho, já adaptado.
+Quero fazer a varredura semanal de concursos públicos da área de TI para saber quais editais podem me interessar.
+
+Período: inscrições abertas ou que abrem nos próximos [N] dias.
+Região: [todo o Brasil / estados ou cidades].
+Cargos buscados: analista de TI, técnico de TI, desenvolvedor/programador, analista de sistemas, suporte, infraestrutura/redes, banco de dados, ciência de dados e segurança da informação.
+
+1. Busque os concursos usando a ferramenta PCI Concursos (MCP), um cargo por vez, e junte os resultados sem repetir o mesmo concurso.
+2. Use as datas calculadas pela própria fonte para dizer se as inscrições estão abertas ou em breve.
+3. Separe FATOS ENCONTRADOS (órgão, cargo, vagas, salário, escolaridade, período de inscrição, link) de SUGESTÕES DA IA (por que pode me interessar, pontos de atenção).
+4. Sinalize quando faltar informação e não invente dados.
+5. Ao final, liste o que eu preciso conferir no edital oficial antes de me inscrever.
+
+Formato: tabela ordenada pelo fim das inscrições (mais urgente primeiro) + resumo de até 5 linhas.
 ```
 
 ```text
-Cole aqui o seu segundo atalho, já adaptado.
+Quero comparar os concursos [concurso A], [concurso B] e [concurso C].
+
+Meu objetivo é: decidir em quais concursos de TI vale a pena focar os estudos agora.
+
+Use estes critérios:
+1. Aderência do cargo à minha área de TI
+2. Remuneração e número de vagas
+3. Tempo até a prova e prazo de inscrição
+4. Local de trabalho e escolaridade exigida
+
+Para cada opção:
+- apresente evidências relevantes (com link da fonte);
+- destaque benefícios;
+- destaque riscos ou limitações;
+- sinalize quando faltar informação.
+
+Ao final, faça uma comparação clara e indique qual opção parece mais adequada com base nos critérios definidos.
+
+Não tome a decisão por mim. Mostre o raciocínio e os dados para que eu possa decidir.
 ```
 
 ### Minha Delegação
 
 ```text
-Cole aqui o pedido que você entregou à IA, com objetivo, contexto, recursos, limites e sucesso.
+OBJETIVO
+Gerar o relatório semanal de concursos públicos de TI com inscrições abertas ou prestes a abrir, para eu decidir em quais vale a pena me inscrever.
+
+CONTEXTO
+O relatório é só para mim. Eu acompanho concursos da área de TI (desenvolvimento, suporte, infraestrutura, redes, análise de sistemas, banco de dados, dados e segurança da informação) em todo o Brasil. Quero saber o que está aberto, o que abre em breve e qual é o prazo de cada um.
+
+RECURSOS
+Ferramenta PCI Concursos via MCP (somente consulta): busca por cargo, pesquisa por termo e lista de concursos. Use apenas os links que a ferramenta retornar.
+
+LIMITES
+- Não enviar mensagens, e-mails nem notificações em meu nome.
+- Não criar, alterar ou apagar compromissos na minha agenda.
+- Não usar nem pedir dados pessoais ou sensíveis.
+- Não fazer inscrição em nenhum concurso.
+- Não inventar datas, salários ou vagas: se a fonte não trouxer, escreva "não informado".
+- Qualquer ação fora da consulta espera a minha aprovação.
+
+SUCESSO
+- Todos os concursos listados são da área de TI e têm inscrições abertas ou em breve.
+- Cada linha tem órgão, cargo, vagas, salário, período de inscrição, situação e link da fonte.
+- Fatos encontrados ficam separados das sugestões da IA.
+- Sem concursos repetidos, ordenados pelo prazo mais urgente.
+- Eu consigo conferir 3 concursos por amostragem no site e os dados batem.
+
+Antes de começar, mostre como pretende realizar essa tarefa.
 ```
 
 ### O Plano da IA
